@@ -3,6 +3,7 @@
     using namespace std;
     void createRandomBoard();
     void updateCounts();
+    void updateBoard();
     void drawBoard();
 
     int NUM_ROWS = 3;
