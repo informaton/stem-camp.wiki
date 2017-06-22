@@ -90,4 +90,47 @@
     }
     return count;
     }
+## mainLoop
+    int mainLoop(){
+    char userInput;
+    if(NUM_ROWS==0){
+        cout << "What would you like to do?"  << endl;
+        cout << "(r) Create a random board"  << endl <<
+                "(x) Exit the game" << endl;
+        cin >> userInput;
+        if(userInput == 'r'){
+           getBoardSize();
+           createRandomBoard();
+        }
+        else if(userInput == 'x'){
+            return 0;
+        }
+        else{
+            cout << "Sorry, I didn't quite catch that." << endl;
+        }
+    }
+    else{
+      drawBoard();
+      cout << "What would you like to do?"  << endl;
+      cout << "(r) Create a new random board"  << endl <<
+              "(x) Exit the game" << endl <<
+              "(n) See the next iteration of life" << endl;
 
+      cin >> userInput;
+      if(userInput == 'r'){
+         getBoardSize();
+         createRandomBoard();
+         updateCounts();
+      }
+      else if(userInput == 'x'){
+          return 0;
+      }
+      else if(userInput == 'n'){
+          updateBoard();
+      }
+      else{
+          cout << "Sorry, I didn't quite catch that." << endl;
+      }
+    }
+    return 1;
+    }
