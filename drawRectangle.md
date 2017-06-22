@@ -11,6 +11,9 @@
         }
     }
 ## Example
+Draw a 4x10 rectangle of stars (*).
+
+    #include <iostream.h>
     int main(){
         drawRectangle(4,10);
         return 0;
