@@ -33,6 +33,23 @@
     }
         return 0;
     }
+## getBoardSize
+    int getBoardSize(){
+    // Get number of rows and number of columns from the user.
+    NUM_ROWS = 0;
+    NUM_COLS = 0;
+    while(NUM_ROWS<3 || NUM_ROWS>=MAX_ROWS_ALLOWED ||
+          NUM_COLS<3 || NUM_COLS>=MAX_COLS_ALLOWED){
+        cout << "Please enter the number of rows and columns for your game." << endl;
+        cout << "Rows? ";
+        cin >> NUM_ROWS;
+        cout << "Columns? ";
+        cin >> NUM_COLS;
+    }
+    cout << "You want a " << NUM_ROWS << " x "
+         << NUM_COLS << "board\n";
+    return 1;
+    }
 
 ## createRandomBoard
     void createRandomBoard(){
