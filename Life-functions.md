@@ -60,3 +60,34 @@
         cout << endl;
     }
     }
+
+## neighborCounts
+    int neighborCounts(int r, int c){
+    int count = 0;
+    if(r-1>0){
+        if(c-1>0){        
+            count += computers[r-1][c-1];
+        }
+        count += computers[r-1][c];
+        if(c+1<NUM_COLS){
+            count += computers[r-1][c+1];
+        }
+    }
+    if(r+1<NUM_ROWS){
+        if(c-1>0){
+            count += computers[r+1][c-1];
+        }
+        count += computers[r+1][c];
+        if(c+1<NUM_COLS){       
+            count += computers[r+1][c+1];
+        }
+    }
+    if(c-1>0){
+        count += computers[r][c-1];
+    }
+    if(c+1<NUM_COLS){
+        count += computers[r][c+1];
+    }
+    return count;
+    }
+
