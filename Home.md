@@ -3,5 +3,6 @@
 ## ASCII art
 * [[drawRectangle]]
 * [[drawSquare]]
+* [[drawRandomBoard]]
 
 ## User interface
