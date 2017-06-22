@@ -14,7 +14,22 @@
     
     int main(int argc, char *argv[])
     {
+    if(argc>1){
+        cout << "Sorry, I don't handle command line argument just yet" << endl;
+        /*
+        for(int i=0;i<argc;i++){
+            cout << "Argument["<< i<<"] = " << argv[i] << endl;
+        }
+        */
+    }
+    else{
+        // Starter interface
+        char userInput;
+        cout << "Welcome to the game of life!" << endl;
+        while(mainLoop());
+        cout << "Good bye";
 
+    }
         return 0;
     }
 
