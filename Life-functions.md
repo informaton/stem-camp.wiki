@@ -4,6 +4,8 @@
     void createRandomBoard();
     void updateCounts();
     void updateBoard();
+    int getBoardSize();
+    int mainLoop();
     void drawBoard();
 
     int NUM_ROWS = 3;
