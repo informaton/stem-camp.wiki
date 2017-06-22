@@ -5,4 +5,6 @@
 * [[drawSquare]]
 * [[drawRandomBoard]]
 
+## [[Life functions]]
+
 ## User interface
