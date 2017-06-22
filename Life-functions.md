@@ -149,3 +149,19 @@
     }
     return 1;
     }
+
+## updateBoard
+    void updateBoard(){
+    updateCounts();
+    for(int row=0;row<NUM_ROWS){
+        for(int col=0;col<NUM_COLS){
+            int curCount = neighborcounts[row][col];
+            if(curCount<2 || curCount>3){
+                computers[r][c]=0;
+            }
+            if(curCount==3){
+                computers[r][c]=1;
+            }
+        }
+    }
+    }
