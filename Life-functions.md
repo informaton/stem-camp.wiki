@@ -67,7 +67,7 @@
     // Update the neighbor counts according to the neighbors.
     for(int r=0;r<NUM_ROWS; r++){
         for(int c=0;c<NUM_COLS;c++){
-            neighborcounts[r][c] = 0;
+            neighborcounts[r][c] = neighborCounts(r,c);
         }
     }
     }
