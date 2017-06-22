@@ -1,5 +1,7 @@
 # Source code examples
 
+* [[Student starter code]]
+
 ## ASCII art
 * [[drawRectangle]]
 * [[drawSquare]]
