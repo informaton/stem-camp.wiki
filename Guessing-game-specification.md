@@ -1,4 +1,27 @@
+# Specification
+
+This guessing game requires a secret number be generated randomly by the computer between 1 and 100.  
+The user is given instructions, prompted for their guess, and given feedback on their guess in relation to the secret number.
+
+## Part 1
+1. Generate a secret number randomly between 1 and 100.
+1. Prompt the user to enter a valid number in that range.
+1. Notify the user if they guessed correctly, too high, or too low.
+
+## Part 2
+1. Continue to prompt the user to enter a valid number until they get it correct.
+
+## Part 3
+1. Keep track of the number of guesses the user takes to guess correctly.
+1. Notify the user how they did with a message corresponding to the number of guesses it took.
+
+## Extensions
+1.  Add an "easter egg".  If a certain number that only you know is entered, you win automatically with a special message.
+1.  Prompt the user to give you the range of values to use (max and minimums)
+
 # Starter code
+
+## main
 
     #include <iostream>
     using namespace std;
