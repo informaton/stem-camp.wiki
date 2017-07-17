@@ -1,7 +1,7 @@
 # Specification
 
-This guessing game requires a secret number be generated randomly by the computer between 1 and 100.  
-The user is given instructions, prompted for their guess, and given feedback on their guess in relation to the secret number.
+- This guessing game requires a secret number be generated randomly by the computer between 1 and 100.  
+- The user is given instructions, prompted for their guess, and given feedback on their guess in relation to the secret number.
 
 ## Part 1
 1. Generate a secret number randomly between 1 and 100.
