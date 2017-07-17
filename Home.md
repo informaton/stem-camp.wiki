@@ -1,6 +1,7 @@
 # Source code examples
 
 * [[Student starter code]]
+* [[Random number]]
 
 ## ASCII art
 * [[drawRectangle]]
