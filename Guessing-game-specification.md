@@ -18,6 +18,11 @@
 ## Extensions
 1.  Add an "easter egg".  If a certain number that only you know is entered, you win automatically with a special message.
 1.  Prompt the user to give you the range of values to use (max and minimums)
+1.  Tell the user how long it took them to solve the game, put the format in minutes and seconds.
+1.  Create a bot that acts as the player.  Show the output for the bot's and how many times it took them to play.
+1.  Create a simulator for your bot and have it run 1000 iterations.  Show the average number of times it took to find the number.
+1.  Update the game to use floating point numbers (float).
+1.  Submit your console output in HTML format.
 
 # Starter code
 
