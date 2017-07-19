@@ -4,9 +4,8 @@
   - [[PM Class|Day1 pm]]
 ## Day 2
   ### [[Guessing game specification/starter code|Guessing game specification]]
-  - ### [[AM Class|Day2 am]]
-  - ### [[PM Class|Day2 pm]]
 ## Day 3
+  ### [[ASCII Art: specification/starter code|ASCII Art specification]]
   - [[AM Class|Day3 am]]
   - [[PM Class|Day3 pm]]
 ## Day 4
