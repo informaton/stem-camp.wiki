@@ -8,7 +8,7 @@
   ### [[ASCII Art: specification/starter code|ASCII Art specification]]
   - [[AM Class|Day3 am]]
   - [[PM Class|Day3 pm]]
-  ### [[Guessing game specification/starter code|Where's-Waldo-Specification]
+  ### [[Guessing game specification/starter code|Where's-Waldo-Specification]]
 ## Day 4
   - [[AM Class|Day4 am]]
   - [[PM Class|Day4 pm]]
