@@ -15,6 +15,7 @@
 # Code Snippets
 * [[Student starter code]]
 * [[Random number]]
+* [[Writing to a file]]
 
 # ASCII art
 * [[drawRectangle]]
