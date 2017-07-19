@@ -95,3 +95,82 @@
     
         return 0;
     }
+
+# ASCII Art examples
+
+    #include <iostream>
+    
+    using namespace std;
+    const int ROW_SIZE = 31;
+    const int COL_SIZE = 31;
+    char getNoise(int row, int col){
+        if(row<1||row>8 || col<1 || col>8)
+            return '?';
+        else
+            return rand()%60+50;
+    }
+    char getFrame(int row, int col){
+        if(row<1||row>(ROW_SIZE-2) || col<1 || col>(COL_SIZE-2))
+            return '?';
+        else
+            return ' ';
+    }
+    char getX(int row, int col){
+        if(row<1||row>(ROW_SIZE-2) || col<1 || col>(COL_SIZE-2)){
+            return '?';
+        }
+        else if(row+col==ROW_SIZE-1 || row==col){
+            return 'X';
+        }
+        else{
+            return ' ';
+        }
+    }
+    char getXInverted(int row, int col){
+        if(row<1||row>(ROW_SIZE-2) || col<1 || col>(COL_SIZE-2)){
+            return '?';
+        }
+        else if(row+col==ROW_SIZE-1 || row==col){
+            return ' ';
+        }
+        else{
+            return 'X';
+        }
+    }
+    
+    void drawGrid(char [ROW_SIZE][COL_SIZE]);
+    
+    int main(int argc, char *argv[])
+    {
+        char grid[ROW_SIZE][COL_SIZE];// = {' '};
+        //drawGrid(grid);
+    
+        int row,col;
+    
+        //1.Create an 9x9 grid of '+' signs.
+        for(row=0;row<ROW_SIZE;row=row+1){
+            for(col=0;col<COL_SIZE;col++){
+                //grid[row][col]=getNoise(row,col);
+                //grid[row][col]=getFrame(row,col);
+                //grid[row][col]=getX(row,col);
+                grid[row][col]=getXInverted(row,col);
+                //cout << '(' << row << ',' << col << ")\t";
+            }
+            // cout << endl;
+        }
+    
+    
+        // Draw the grid
+        drawGrid(grid);
+    
+        return 0;
+    }
+    void drawGrid(char grid[ROW_SIZE][COL_SIZE]){
+        for(int row=0;row<ROW_SIZE;row=row+1){
+            for(int col=0;col<COL_SIZE;col++){
+                cout << grid[row][col];
+            }
+            cout << endl;
+        }
+    }
+
