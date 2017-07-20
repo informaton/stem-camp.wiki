@@ -25,30 +25,20 @@
 
 # Starter code
 
-## main
-
-    #include <iostream>
-    // Include any additional libraries here
-
-    // Place your function declarations here
-    
-    using namespace std;
-    int main(int argc, char *argv[])
-    {
-        return 0;
-    }
-    // Define your previously declared functions here
-
-## From AM class
-
     #include <iostream>
     #include <time.h>
+    // Include any additional libraries here        
+
     //#define ALPHABET_SIZE 50
-    using namespace std;
+
+    // Define any global constants
     const int ROW_SIZE = 9;
     const int COL_SIZE = 9;
     const int ALPHABET_SIZE = 9;
-    
+
+    // Place your function declarations here
+
+    using namespace std;
     int main(int argc, char *argv[])
     {
         srand(time(NULL));
@@ -69,11 +59,11 @@
             }
         }
     
-        alphabet[0][1]='H';
-        alphabet[0][2]='Y';
-        alphabet[0][3]='A';
-        alphabet[0][4]='T';
-        alphabet[0][5]='T';
+        alphabet[0][1]='W';
+        alphabet[0][2]='A';
+        alphabet[0][3]='L';
+        alphabet[0][4]='D';
+        alphabet[0][5]='O';
     
         for(row = 0; row<ROW_SIZE; row++){
             for(col=0; col< COL_SIZE;col++){
@@ -85,3 +75,5 @@
     
         return 0;
     }
+
+    // Define your previously declared functions here
