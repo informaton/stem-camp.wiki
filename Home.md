@@ -11,6 +11,8 @@
 
 ## Day 4
   ### [[Where's Waldo game specification/starter code|Where's-Waldo-Specification]]
+  ### [Game of life Background](https://docs.google.com/presentation/d/1EeEH2uXM6QOEkgZvC0EMmSZae_QOwetk9xJw1BWG-EQ/embed?start=false&loop=false&delayms=3000)
+  ### [Game of life Specifications](https://docs.google.com/presentation/d/1Kmwqm7ZBbtXPFt4yApsTSas6E9-LAikWyGhjVt4U6j8/embed?start=false&loop=false&delayms=3000)
   - [[AM Class|Day4 am]]
   - [[PM Class|Day4 pm]]
 
