@@ -27,5 +27,3 @@
 * [[drawRandomBoard]]
 
 # [[Life functions]]
-
-# User interface
